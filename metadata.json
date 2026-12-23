@@ -1,0 +1,6 @@
+{
+  "name": "CarBook",
+  "description": "A private, offline-first mobile app built for vehicle owners in Bangladesh to track daily income, expenses, profits, document expiry dates, and encrypted Google Drive backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

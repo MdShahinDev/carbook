@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-bengali: "Hind Siliguri", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #faf9f6;
+  --color-surface: #fffdf9;
+  --color-emerald-brand: #0e9f6e;
+  --color-emerald-deep: #059669;
+  --color-marigold: #f59e0b;
+  --color-sky-brand: #0284c7;
+  --color-coral-brand: #e11d48;
+  --color-ink: #1f2937;
+  --color-ink-muted: #525f70;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #faf9f6;
+    color: #1f2937;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-bn {
+  font-family: var(--font-bengali);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.warm-shadow {
+  box-shadow: 0 12px 36px -12px rgba(31, 41, 55, 0.08), 0 4px 12px -4px rgba(14, 159, 110, 0.06);
+}
+
+.phone-shadow {
+  box-shadow: 0 32px 64px -20px rgba(31, 41, 55, 0.22), 0 12px 24px -10px rgba(14, 159, 110, 0.14);
+}
+
+.soft-grid-bg {
+  background-image: radial-gradient(rgba(14, 159, 110, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
